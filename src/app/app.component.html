@@ -1,0 +1,22 @@
+
+<nz-back-top [nzTemplate]="tpl" [nzVisibilityHeight]="100" class="backToTopSmallScreen">
+  <ng-template #tpl>
+    <div class="ant-back-top-inner"><i class="bi bi-arrow-up-circle-fill"></i></div>
+  </ng-template>
+</nz-back-top>
+
+<header>
+  <app-header></app-header>
+</header>
+
+<div class="content" role="main">
+  <p-toast></p-toast>
+  <main>
+    <router-outlet (activate)="onActivate($event)" class="router-outlet"></router-outlet>
+  </main>
+  
+  <app-my-loader></app-my-loader>
+  <footer>
+    <app-footer></app-footer>
+  </footer>
+</div>

@@ -1,0 +1,9 @@
+
+<nav class="dropdown">
+  <a [routerLink]="_main_link" class="dropbtn">
+    {{ _menu_title }}
+  </a>
+  <div class="dropdown-content">
+    <a *ngFor="let item of _menu_items" [routerLink]="item['link']" (click)="scroolToTop()">{{ item['label'] }}</a>
+  </div>
+</nav>

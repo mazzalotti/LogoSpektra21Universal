@@ -1,0 +1,49 @@
+
+.gallery-container {
+  margin-top: 35px;
+  margin-bottom: 35px;
+  display: inline-table;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 360px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  & img {
+    max-width: 360px;
+    max-height: 300px;
+    width: auto;
+    height: auto;
+    margin: auto;
+    display: block;
+  }
+
+  &:hover {
+    border: 1px solid #777;
+  }
+}
+
+/*ng-zorro galerija podešavanje*/
+nz-image-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+::ng-deep .ant-image-preview-mask {
+  background-color: rgba(0, 0, 0, 0.89) !important;
+}
+
+::ng-deep .ant-image-preview-operations {
+  background: rgba(0, 0, 0, 0.62) !important;
+}
+/*end ng-zorro galerija podešavanje*/

@@ -1,0 +1,46 @@
+
+<app-cover-parallax-head title="Stručni tim"
+                         imgUrl="../../../assets/strucni_tim.jpg"
+                         [fixed]="true" [higher]="true"></app-cover-parallax-head>
+
+<div class="main-div">
+  <div class="second-div grid px-lg-15 px-md-13">
+    <article class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3" *ngFor="let member of team_members$ | async" data-aos="fade-up" data-aos-once="false">
+      <div class="shadow border-round h-full post-card" [style.display]="member.loadedPhoto ? 'block' : 'none'">
+
+        <span [style.display]="member.loadedPhoto ? 'block' : 'none'">
+          <img [src]="member.photo | zalepiRootUrl"
+               (load)="member.loadedPhoto = true"
+               class="block w-full border-round-top round-img" alt="BlogImage" />
+        </span>
+
+        <div class="p-4 pb-2 card-body">
+          <div class="post-naslov team-member-name mb-3">
+            <a [routerLink]="['/nas-tim', member.slug]">
+              <h2>{{member.name}}</h2>
+            </a>
+            
+          </div>
+          <div class="team-member-name mb-3">
+            <h5>{{member.job_title}}</h5>
+          </div>
+          <div class="team-member-opis mb-1">
+
+            <ul>
+              <li *ngFor="let skill of member.skill_tags">{{ skill.name }}</li>
+            </ul>
+          </div>
+        </div>
+        <div class="member-footer-btn">
+          <p-button [routerLink]="['/nas-tim', member.slug]"
+                    type="button" class="details-btn mb-4"
+                    styleClass="">Detaljnije</p-button>
+        </div>
+
+      </div>
+    </article>
+  </div>
+</div>
+
+
+

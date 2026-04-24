@@ -1,0 +1,85 @@
+<!--<p>send-contact-form works!</p>-->
+
+<div class="card mb-3" style="width: 100%;">
+  <div class="card-body">
+    <h5><i class="bi bi-pencil-fill icon-blue"></i> <span class="contact-data-lm-10">Pišite nam</span></h5>
+    <div>
+      <!--Kontakt forma-->
+      <form [formGroup]="form" (ngSubmit)="sendContact()" class="row g-3">
+
+        <div class="col-12 col-xl-6 col-lg-12 col-md-12 mb-3"
+             [class.invalid]="form.get('ime')?.invalid && submitted">
+          <label for="NAME" class="form-label">Ime</label>
+          <input type="text" class="form-control" id="NAME"
+                 aria-describedby="nameHelp"
+                 formControlName="ime"
+                 appSamoSlova>
+          <div *ngIf="form.get('ime')?.invalid && submitted" id="nameHelp" class="form-text">
+            <div *ngIf="form.controls.ime.errors?.required" class="form-text">Ovo polje je obavezno</div>
+            <div *ngIf="form.controls.ime.errors?.pattern" class="form-text">Ime može da sadrži samo slova</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-6 col-lg-12 col-md-12 mb-3"
+             [class.invalid]="form.get('prezime')?.invalid && submitted">
+          <label for="SURNAME" class="form-label">Prezime</label>
+          <input type="text" class="form-control" id="SURNAME"
+                 aria-describedby="surnameHelp"
+                 formControlName="prezime"
+                 appSamoSlova>
+          <div *ngIf="form.get('prezime')?.invalid && submitted" id="surnameHelp" class="form-text">
+            <div *ngIf="form.controls.prezime.errors?.required" class="form-text">Ovo polje je obavezno</div>
+            <div *ngIf="form.controls.prezime.errors?.pattern" class="form-text">Prezime može da sadrži samo slova</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-6 col-lg-12 col-md-12 mb-3"
+             [class.invalid]="(form.get('email')?.invalid || form.errors?.atLeastOne) && submitted">
+          <label for="EMAIL" class="form-label">Email</label>
+          <input type="text" class="form-control" id="EMAIL"
+                 aria-describedby="emailHelp"
+                 formControlName="email">
+          <div *ngIf="form.get('email')?.invalid && submitted" id="emailHelp" class="form-text">
+            <div *ngIf="form.controls.email.errors?.email && submitted" id="phoneHelp" class="form-text">Neispravan format e-mail adrese</div>
+          </div>
+          <div *ngIf="form.errors?.atLeastOne && submitted" id="phoneHelp" class="form-text">
+            <div id="phoneHelp" class="form-text">Potreban je minimum jedan kontakt podatak</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-6 col-lg-12 col-md-12 mb-3"
+             [class.invalid]="(form.get('telefon')?.invalid || form.errors?.atLeastOne) && submitted">
+          <label for="PHONE" class="form-label">Telefon</label>
+          <input type="text" class="form-control" id="PHONE" name="PHONE"
+                 aria-describedby="phoneHelp"
+                 formControlName="telefon"
+                 appPhone>
+          <div *ngIf="form.get('telefon')?.invalid && submitted" id="phoneHelp" class="form-text">
+            <div *ngIf="form.controls.telefon.errors?.minlength" id="phoneHelp" class="form-text">Minimalna dužina je 9</div>
+          </div>
+          <div *ngIf="form.errors?.atLeastOne && submitted" id="phoneHelp" class="form-text">
+            <div id="phoneHelp" class="form-text">Potreban je minimum jedan kontakt podatak</div>
+          </div>
+
+        </div>
+
+        <div class="col-12 col-lg-12 col-md-12 mb-3"
+             [class.invalid]="form.get('poruka')?.invalid && submitted">
+          <label for="NOTE" class="form-label">Vaša poruka</label>
+          <textarea class="form-control" id="NOTE" formControlName="poruka" rows="4" cols="50">
+
+                </textarea>
+          <div *ngIf="form.get('poruka')?.invalid && submitted" id="noteHelp" class="form-text">
+            <div *ngIf="form.controls.poruka.errors?.required" class="form-text">Ovo polje je obavezno</div>
+          </div>
+        </div>
+
+        <div class="col-auto">
+          <button type="submit" class="btn btn-primary mb-3" pRipple>Pošaljite</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+

@@ -1,0 +1,68 @@
+@import '../../../styles/abstracts/variables';
+
+h1 {
+  letter-spacing: 1px;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 20px;
+}
+
+.member-content {
+  min-height: 50px;
+  background-color: #f8f9fa;
+  padding-left: 100px;
+  padding-right: 100px;
+  margin-left: 0;
+  width: 100%;
+}
+
+.member-name {
+  /*color: #3e3e3e;*/
+  color: $primary-tile-color;
+}
+
+.member-photo {
+
+  & img {
+    border-radius: 50%;
+    border: 8px solid #8ad7f6;
+    margin: 15px auto 15px auto;
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    min-width: 100px;
+  }
+}
+
+.member-info {
+  padding-top: 50px !important;
+}
+
+
+@media screen and (max-width: 900px) {
+  
+}
+
+@media screen and (max-width: 767px) {
+
+  .member-content {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  .member-info {
+    padding-top: 10px !important;
+    text-align: center;
+
+    & ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .member-content {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

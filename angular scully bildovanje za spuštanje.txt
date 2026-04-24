@@ -1,0 +1,10 @@
+ng build --aot
+
+npm run scully
+
+u slučaju promene rute:
+npx scully --scanRoutes
+ili
+npm run scully -- --scanRoutes
+
+npm run scully:serve

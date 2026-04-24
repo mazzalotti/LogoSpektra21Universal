@@ -1,0 +1,62 @@
+
+.razvojna-mapa-tekst {
+  border-left: 10px solid #b1dbfb;
+  border-radius: 4px;
+  color: #2196f3 !important;
+  background: transparent !important;
+  font-size: 16px;
+  font-family: Roboto,sans-serif;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  padding: 16px;
+  align-items: center;
+  display: flex;
+  position: relative;
+
+  &:before {
+    background-color: currentColor;
+    border-radius: inherit;
+    content: "";
+    opacity: .12;
+    pointer-events: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+  }
+
+  & > i {
+    font-size: 32px;
+    padding: 16px;
+    position: relative;
+  }
+
+  & ul {
+    margin: auto;
+  }
+}
+
+.info-area {
+  padding-left: 10%;
+  padding-right: 10%;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+@media screen and (max-width: 575px) {
+
+  .razvojna-mapa-tekst {
+    display: inherit;
+
+    & > i {
+      padding-left: unset;
+      display: flex;
+      justify-content: center;
+    }
+
+    & ul {
+      padding-left: inherit;
+    }
+  }
+}

@@ -1,0 +1,11 @@
+
+@import '../abstracts/variables';
+
+.dynamicContentWrapper {
+  color: $primary-grey-color !important;
+  font-size: 15px !important;
+  line-height: 24px !important;
+  padding-top: 25px !important;
+  margin-bottom: 0 !important;
+  letter-spacing: .1px !important;
+}

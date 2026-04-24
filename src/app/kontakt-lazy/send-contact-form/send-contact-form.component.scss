@@ -1,0 +1,56 @@
+.contact-data-lm-10 {
+  margin-left: 10px;
+}
+
+.form-text {
+  position: absolute;
+  margin-top: 0;
+  width: 100%;
+}
+
+/*******************
+Invalid validation
+*******************/
+.invalid {
+  color: red;
+  animation: .8s shake;
+
+  & .form-text {
+    color: red;
+  }
+
+  & input, & textarea {
+    border: 1px solid red;
+
+    &:focus, &:focus {
+      border-color: red;
+      box-shadow: 0 0 0 .25rem rgba(255, 3, 3, 0.3);
+    }
+  }
+}
+
+@keyframes shake {
+  0% {
+    transform: skewX(-15deg);
+  }
+
+  5% {
+    transform: skewX(15deg);
+  }
+
+  10% {
+    transform: skewX(-15deg);
+  }
+
+  15% {
+    transform: skewX(15deg);
+  }
+
+  20% {
+    transform: skewX(0deg);
+  }
+
+  100% {
+    transform: skewX(0deg);
+  }
+}

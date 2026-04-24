@@ -1,0 +1,20 @@
+
+<app-cover-parallax-head title="Razvojna mapa" imgUrl="../../assets/rana_intervencija.jpg"></app-cover-parallax-head>
+
+<div class="info-area" data-aos="fade-up" data-aos-once="true">
+
+  <div class="razvojna-mapa-tekst">
+    <i class="bi bi-info-circle"></i>
+    <ul>
+      <li>Razvojne norme predstavljaju pokazatelje urednog razvoja deteta po određenim fazama.</li>
+      <li>Na osnovu njih se roditelji mogu usmeriti na ono ponašanje koje se očekuje u određenim razvojnim periodima.</li>
+      <li>
+        Norme nisu strogi pokazatelji razvoja u smislu da mogu postojati diskretne individualne razlike, <!--<br />-->
+        ali nijedna faza razvoja ne sme da izostane, niti kašnjenja smeju biti duga.
+      </li>
+    </ul>
+  </div>
+</div>
+
+<app-card-item-list *ngIf="productList$ | async as productList" [productList]="productList" [reverse]="true"
+                    classStyle="col-lg-3 col-md-4 col-sm-6 col-xs-12"></app-card-item-list>

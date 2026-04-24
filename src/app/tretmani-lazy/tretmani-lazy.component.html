@@ -1,0 +1,6 @@
+
+<app-cover-parallax-head title="Tretmani"
+                         imgUrl="../../../assets/tretmani_cover_main.jpg"
+                         [fixed]="true" [higher]="true"></app-cover-parallax-head>
+
+<app-card-item-list *ngIf="productList$ | async as productList" [productList]="productList"></app-card-item-list>

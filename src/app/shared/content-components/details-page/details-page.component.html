@@ -1,0 +1,11 @@
+
+<div class="details-content" data-aos="fade-up" data-aos-once="true" *ngIf="data$ | async as data">
+
+  <app-cover-parallax-head [imgUrl]="(data?.cover  | zalepiRootUrl)"
+                           [showTitle]="false" [higher]="true"
+                           *ngIf="data?.cover"></app-cover-parallax-head>
+  <h1 *ngIf="data?.main_title">{{data?.main_title}}</h1>
+  <h1 *ngIf="!data?.main_title">{{data?.title}}</h1>
+  <article class="dynamicContentWrapper" [innerHTML]="data?.body | safeHtml" appHrefToRouterLink>
+  </article>
+</div>

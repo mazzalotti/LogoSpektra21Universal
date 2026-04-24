@@ -1,0 +1,154 @@
+@import '../../../../styles/abstracts/variables';
+
+.h1-invisible {
+  font-size: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  margin-left: 50px;
+  margin-right: 25px;
+  margin-top: auto;
+  margin-bottom: auto;
+
+  & > a > img {
+    margin-top: 2px;
+    height: 100px;
+    transition: 0.3s;
+  }
+}
+
+.main-menu {
+  position: fixed;
+  top: 0px;
+  left: 0;
+  right: 0;
+  height: 100px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  /*color: #3e3e3e;*/
+  color: $primary-tile-color;
+  font-weight: 600;
+  background-color: white;
+  z-index: 100;
+  transition: 0.3s;
+  margin-left: 0;
+
+  &.main-menu-smaller {
+    height: 50px;
+    transition: 0.3s;
+
+    .logo > a > img {
+      height: 50px;
+      transition: 0.3s;
+    }
+
+    app-hamburger-menu {
+      top: 6px;
+      top: 16px;
+      transition: 0.3s;
+    }
+  }
+}
+
+.main-menu-items {
+  margin-top: auto;
+  margin-bottom: auto;
+  font-family: "Myriad Pro", sans-serif;
+  font-weight: 200;
+  font-size: 0.88em;
+}
+
+app-hamburger-menu {
+  position: inherit;
+  top: 23px;
+  top: 33px;
+  transition: .3s;
+  max-width: 430px;
+}
+
+@media screen and (max-width: 1035px) {
+  .logo {
+    margin-left: 0;
+    width: 100%;
+
+    & > a > img {
+      height: 80px;
+      transition: 0.3s;
+    }
+  }
+
+  .main-menu {
+    height: 80px;
+    transition: 0.3s;
+
+    & .container {
+      display: none;
+      transition: 0.3s;
+    }
+  }
+
+}
+
+@media screen and (max-width: 975px) {
+  .logo {
+    margin-left: 0;
+
+    & > a > img {
+      height: 80px;
+      transition: 0.3s;
+    }
+  }
+
+  .main-menu {
+    height: 80px;
+    transition: 0.3s;
+  }
+
+}
+
+@media screen and (max-width: 767px) {
+  .logo {
+    margin-left: 0;
+
+    & > a > img {
+      height: 80px;
+      transition: 0.3s;
+    }
+  }
+
+  .main-menu {
+    height: 80px;
+    transition: 0.3s;
+  }
+
+  .main-menu.main-menu-smaller {
+
+    & .container {
+      display: none;
+      transition: 0.3s;
+    }
+  }
+
+}
+
+@media screen and (max-width: 575px) {
+
+  .logo {
+    margin-left: 0;
+
+    & > a > img {
+      height: 65px;
+      transition: 0.4s;
+    }
+  }
+
+  .main-menu {
+    height: 80px;
+    transition: 0.4s;
+  }
+
+}

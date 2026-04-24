@@ -1,0 +1,13 @@
+@import '../abstracts/variables';
+
+.border-round {
+  border-radius: $primary-border-radius;
+}
+
+.border-round-right, .border-round-top {
+  border-top-right-radius: $primary-border-radius;
+}
+
+.border-round-left, .border-round-top {
+  border-top-left-radius: $primary-border-radius;
+}

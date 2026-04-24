@@ -1,0 +1,78 @@
+
+<div class="main-menu row" role="navigation">
+  <div class="col-12 col-xl-12 col-md-12 col-sm-12 col-xs-12">
+
+    <h1 class="h1-invisible">Logopedski centar LogoSpektra</h1>
+  </div>
+  <div class="logo col-xl-3 col-lg-3 col-md-12 col-sm-12 col-12">
+    <a [routerLink]="['/']" (click)="scroolToTop()">
+      <img src="../assets/Logo1.svg" alt="LogoSpektra logo">
+    </a>
+
+  </div>
+
+  <app-hamburger-menu class="ham-menu"></app-hamburger-menu>
+
+  <div class="container items-of-main-menu col-xl-8 col-lg-8 col-md-8 col-sm-12 col-12">
+    <nav class="row row-cols-auto main-menu-items">
+
+      <div class="col">
+        <a [routerLink]="['/']" (click)="scroolToTop()">
+          Početna
+        </a>
+      </div>
+
+      <div class="col">
+        <app-menu-on-hover menu_title="O nama" [menu_items]="o_nama_items"></app-menu-on-hover>
+      </div>
+
+      <div class="col">
+        <app-menu-on-hover menu_title="Govor i jezik" [menu_items]="govor_i_jezik_items"></app-menu-on-hover>
+      </div>
+
+      <div class="col">
+        <a [routerLink]="['/opste/senzorna-integracija']" (click)="scroolToTop()">
+          Senzorna integracija
+        </a>
+      </div>
+
+      <div class="col">
+        <a [routerLink]="['/opste/tomatis-metoda']" (click)="scroolToTop()">
+          Tomatis® metoda
+        </a>
+      </div>
+
+      <div class="col">
+        <a [routerLink]="['/galerija']" (click)="scroolToTop()">
+          Galerija
+        </a>
+      </div>
+
+      <div class="col">
+        <a [routerLink]="['/blog']" (click)="scroolToTop()">
+          Blog
+        </a>
+      </div>
+
+      <div class="col">
+        <a [routerLink]="['/kontakt']" (click)="scroolToTop()">
+          Kontakt
+        </a>
+      </div>
+
+      <div class="col">
+        <a [href]="globals.kontakt_data.instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </div>
+
+      <div class="col">
+        <a [href]="globals.kontakt_data.fb">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </div>
+
+    </nav>
+  </div>
+
+</div>

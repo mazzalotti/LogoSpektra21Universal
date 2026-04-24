@@ -1,0 +1,318 @@
+
+@import '../../styles/abstracts/variables';
+
+.home-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.parallax {
+  /* The image used */
+  /*background-image: url("../../assets/main-area-picture-new.jpg");*/
+  /* Set a specific height */
+  min-height: 500px;
+  width: 100%;
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &.logo-spektra {
+    background-image: url("../../assets/main-area-picture-new.jpg");
+  }
+
+  &.tomatis {
+    background-image: url("../../assets/tomatis_2500w.webp");
+  }
+
+  &.senzorna-integracija {
+    background-image: url("../../assets/senzorna_integracija.jpg");
+  }
+
+  &.rana-intervencija {
+    background-image: url("../../assets/rana_intervencija.jpg");
+  }
+}
+
+
+
+.caption {
+  position: absolute;
+  left: 0;
+  top: 150px;
+  width: 100%;
+  text-align: center;
+  color: #111;
+  opacity: 0.8;
+  background-color: white;
+  min-height: 180px;
+
+  & span.border {
+    /*color: #3e3e3e;*/
+    padding: 18px;
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    font-size: 72px;
+    border: none !important;
+    font-family: Myriad Pro !important;
+    line-height: 180px;
+    vertical-align: middle;
+    color: $primary-tile-color;
+
+    & > img {
+      width: 50%;
+      margin-top: 40px;
+      margin-bottom: 40px;
+
+      &.svg-naslov {
+        width: unset;
+        max-height: 50px;
+        max-width: 70%;
+      }
+    }
+  }
+}
+
+.card-rounded-corners {
+  border-radius: 25px;
+  border: 1px solid black;
+  min-height: 250px;
+}
+
+.card-body {
+  align-content: center;
+  text-align: center;
+}
+
+.card-image img {
+  height: 100px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.3;
+}
+
+/*.logo-spektra-title-green > span {
+  color: #8bbd76;
+}*/
+
+.margin-x-0 {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+.home-methods {
+  min-height: 300px;
+  width: 100%;
+  background-color: #f4f4f4;
+}
+
+.home-methods-center {
+  align-items: center;
+  margin: auto;
+}
+
+::ng-deep .ant-carousel .slick-dots {
+  /*mix-blend-mode: difference;*/
+
+  & li {
+    width: 60px;
+
+    & button {
+      opacity: 0.6;
+
+      &:focus, &:hover {
+        opacity: 1;
+      }
+    }
+
+    &.slick-active {
+      width: 60px;
+
+      & button {
+        background: black;
+      }
+    }
+  }
+}
+
+::ng-deep .ant-carousel .slick-slide img {
+  display: inherit;
+}
+
+.prev-next-btn {
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  position: absolute;
+  min-height: 500px;
+
+  & i {
+    font-size: 72px;
+    font-weight: bolder;
+    opacity: 0.3;
+
+    &:hover {
+      cursor: pointer;
+      opacity: 0.5;
+    }
+  }
+}
+
+
+.carousel-main {
+  width: 100%;
+}
+
+.carousel-left {
+  left: 35px;
+}
+
+.carousel-right {
+  right: 35px;
+}
+
+.carousel-left, .carousel-right {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15%;
+  text-align: center;
+  transition: opacity .15s ease;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media screen and (max-width: 1980px) {
+  .parallax {
+    &.logo-spektra {
+      background-image: url("../../assets/main-area-picture-new-1980w.jpg");
+    }
+
+    &.tomatis {
+      background-image: url("../../assets/tomatis_1980w.webp");
+    }
+
+    &.senzorna-integracija {
+      background-image: url("../../assets/senzorna_integracija_1980w.jpg");
+    }
+
+    &.rana-intervencija {
+      background-image: url("../../assets/rana_intervencija_1980w.jpg");
+    }
+  }
+  
+}
+
+@media screen and (max-width: 1440px) {
+  .parallax {
+    &.logo-spektra {
+      background-image: url("../../assets/main-area-picture-new-1440w.jpg");
+    }
+
+    &.tomatis {
+      background-image: url("../../assets/tomatis_1440w.webp");
+    }
+
+    &.senzorna-integracija {
+      background-image: url("../../assets/senzorna_integracija_1440w.jpg");
+    }
+
+    &.rana-intervencija {
+      background-image: url("../../assets/rana_intervencija_1440w.jpg");
+    }
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .parallax {
+    &.logo-spektra {
+      background-image: url("../../assets/main-area-picture-new-900w.jpg");
+    }
+
+    &.tomatis {
+      background-image: url("../../assets/tomatis_900w.webp");
+    }
+
+    &.senzorna-integracija {
+      background-image: url("../../assets/senzorna_integracija_900w.jpg");
+    }
+
+    &.rana-intervencija {
+      background-image: url("../../assets/rana_intervencija_900w.jpg");
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .caption span.border {
+    font-size: 48px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .carousel-left {
+    left: 1px;
+  }
+
+  .carousel-right {
+    right: 1px;
+  }
+
+  .caption {
+    top: 160px;
+
+    & span.border {
+      font-size: 48px;
+    }
+  }
+
+    
+}
+
+@media screen and (max-width: 575px) {
+  .carousel-left {
+    left: 0px;
+  }
+
+  .carousel-right {
+    right: 0px;
+  }
+
+  .caption {
+    top: 160px;
+
+    & span.border {
+      font-size: 36px;
+    }
+  }
+
+  .prev-next-btn {
+    width: 99%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .caption {
+    top: 160px;
+
+    & span.border {
+      font-size: 24px;
+    }
+  }
+
+  .prev-next-btn {
+    width: 95%;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .prev-next-btn {
+    width: 95%;
+  }
+}

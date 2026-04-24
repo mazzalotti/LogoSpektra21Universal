@@ -1,0 +1,64 @@
+<div class="home-page" data-aos="fade-up" data-aos-once="true">
+  
+  <div class="carousel-main">
+    <div class="prev-next-btn">
+      <div class="carousel-left" (click)="carouselControl.pre()">
+        <i class="bi bi-chevron-left"></i>
+      </div>
+      <div class="carousel-right" (click)="carouselControl.next()">
+        <i class="bi bi-chevron-right"></i>
+      </div>
+    </div>
+
+    <nz-carousel nzAutoPlay nzEffect="fade" #carouselControl>
+
+      <div nz-carousel-content>
+        <div class="parallax logo-spektra">
+          <div class="caption">
+            <span class="border"><img src="../assets/main-area-text.svg" alt="LogoSpektra"></span>
+          </div>
+        </div>
+      </div>
+
+      <div nz-carousel-content>
+        <div class="parallax tomatis">
+          <div class="caption">
+
+            <span class="border">
+              Tomatis® metoda
+              <!--<img src="../assets/naslov-senzorna-integracijasvg.svg" alt="Senzorna integracija" class="svg-naslov">-->
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div nz-carousel-content>
+        <div class="parallax senzorna-integracija">
+          <div class="caption">
+
+            <span class="border"><img src="../assets/naslov-senzorna-integracijasvg.svg" alt="Senzorna integracija" class="svg-naslov"></span>
+          </div>
+        </div>
+      </div>
+
+      <div nz-carousel-content>
+        <div class="parallax rana-intervencija">
+          <div class="caption">
+
+            <span class="border"><img src="../assets/naslov-rana-intervencija.svg" alt="Rana intervencija" class="svg-naslov"></span>
+          </div>
+        </div>
+      </div>
+    </nz-carousel>
+  </div>
+
+
+  <div class="home-methods">
+    <div class="row row-cols-auto my-5 margin-x-0 home-methods-center" data-aos="fade-up">
+
+      <app-home-methods></app-home-methods>
+
+    </div>
+  </div>
+
+</div>

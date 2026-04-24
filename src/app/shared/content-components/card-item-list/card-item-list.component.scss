@@ -1,0 +1,74 @@
+@import '../../../../styles/layout/card-list';
+@import '../../../../styles/layout/rounded_card';
+
+
+.post-card {
+  background-color: white;
+}
+
+.post-naslov {
+  font-size: 1.25rem !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  text-align: center;
+
+  & a.uppercase {
+    text-transform: uppercase;
+  }
+}
+
+.main-div .second-div {
+  background-color: #f8f9fa;
+  width: 100%;
+  padding-left: 190px;
+  padding-right: 190px;
+  padding-top: 30px;
+  padding-bottom: 25px;
+}
+
+.shadow.border-round.h-full.post-card > a {
+  width: 100%;
+}
+
+.title-containter {
+  margin: 5px auto 5px auto;
+  padding: 0 !important;
+}
+
+.h-reverse {
+  display: flex;
+  flex-direction: column-reverse;
+
+  & img {
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .main-div .second-div {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .main-div .second-div {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .main-div .second-div {
+    padding-left: 45px;
+    padding-right: 45px;
+  }
+
+  .col-xs-12 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}

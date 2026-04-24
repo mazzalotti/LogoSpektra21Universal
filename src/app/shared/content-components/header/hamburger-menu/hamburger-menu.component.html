@@ -1,0 +1,41 @@
+
+<nav class="hamburger-menu">
+  <!--<button #btn type="button" class="p-button-text no-focus" pButton icon="pi pi-bars" (click)="menuButtonClicked()"></button>-->
+  <i class="pi pi-bars" (click)="menuButtonClicked()"></i>
+  <ul id="menu" nz-menu nzMode="inline" *ngIf="menuToggle" class="shadow">
+    <li class="close-btn">
+      <button #close type="button" class="p-button-text no-focus" pButton icon="pi pi-times" (click)="closeMenu()"></button>
+    </li>
+    <li nz-menu-item (click)="closeMenu()" [routerLink]="['/']">Početna</li>
+    <li nz-submenu nzTitle="O nama">
+      <ul>
+        <li nz-menu-item (click)="closeMenu()" [routerLink]="['/o-nama']">Naš rad</li>
+        <li nz-menu-item (click)="closeMenu()" [routerLink]="['/nas-tim']">Stručni tim</li>
+      </ul>
+    </li>
+    <li nz-submenu nzTitle="Govor i jezik">
+      <ul>
+        <li nz-menu-item (click)="closeMenu()" [routerLink]="['/razvojna-mapa']">Razvojna mapa</li>
+        <li nz-menu-item (click)="closeMenu()" [routerLink]="['/poremecaji']">Govorno jezički i razvojni poremećaji</li>
+        <li nz-menu-item (click)="closeMenu()" [routerLink]="['/tretmani']">Tretmani</li>
+      </ul>
+    </li>
+    <li nz-menu-item (click)="closeMenu()" [routerLink]="['/opste/senzorna-integracija']">Senzorna integracija</li>
+    <li nz-menu-item (click)="closeMenu()" [routerLink]="['/opste/tomatis-metoda']">Tomatis® metoda</li>
+    <li nz-menu-item (click)="closeMenu()" [routerLink]="['/galerija']">Galerija</li>
+    <li nz-menu-item (click)="closeMenu()" [routerLink]="['/blog']">Blog</li>
+    <li nz-menu-item (click)="closeMenu()" [routerLink]="['/kontakt']">Kontakt</li>
+
+    <li nz-menu-item class="make-inline" (click)="closeMenu()">
+      <a [href]="globals.kontakt_data.instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
+
+    </li>
+    <li nz-menu-item class="make-inline" (click)="closeMenu()">
+      <a [href]="globals.kontakt_data.fb">
+        <i class="bi bi-facebook"></i>
+      </a>
+    </li>
+  </ul>
+</nav>

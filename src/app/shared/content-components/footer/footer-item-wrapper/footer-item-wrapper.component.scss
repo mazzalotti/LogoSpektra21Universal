@@ -1,0 +1,50 @@
+@import '../../../../../styles/abstracts/variables';
+
+.margina-50 {
+  margin-bottom: 50px;
+}
+
+.odeljak-naslov {
+  font-size: 17px;
+  font-weight: 500;
+  margin-top: -10px;
+  margin-bottom: 22px;
+  line-height: 37px;
+  padding: 0;
+  position: relative;
+  text-align: left;
+  color: #ffffff !important;
+
+  &::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: auto;
+    /*background-color: #8bbd76;*/
+    background-color: $primary-green-color;
+  }
+
+  &.yellow-line::after {
+    background-color: #ffff85 !important;
+  }
+
+  &.blue-line::after {
+    background-color: #4db2ec !important;
+  }
+
+  &.l-blue-line::after {
+    background-color: #b4e7f8 !important;
+  }
+
+  &.green-line::after {
+    /*background-color: #8bbd76 !important;*/
+    background-color: $primary-green-color !important;
+  }
+
+  &.pink-line::after {
+    background-color: #ff86b3 !important;
+  }
+}

@@ -1,0 +1,44 @@
+<address class="card mb-3" style="width: 90%">
+  <div class="card-body">
+    <h5>
+      <i class="bi bi-geo-alt-fill icon-green"></i>
+      <span class="contact-data-lm-10">Adresa</span>
+    </h5>
+
+    <div>
+      <p>{{ globals.kontakt_data.naziv }}</p>
+      <div *ngFor="let adresa of globals.kontakt_data.adrese" class="adresa">
+        <strong>{{ adresa.naziv }}</strong>
+        <p>{{ adresa.adresa }}</p>
+        <p>{{ adresa.mesto }}</p>
+      </div>
+    </div>
+  </div>
+</address>
+<address class="card mb-3" style="width: 90%">
+  <div class="card-body mt-3">
+    <div>
+      <p *ngFor="let telefon of globals.kontakt_data.telefoni">
+        <i class="bi bi-telephone-fill icon-blue"></i>
+        <span class="contact-data-lm-10">{{ telefon }}</span>
+      </p>
+
+      <p>
+        <i class="bi bi-envelope-fill icon-blue"></i>
+        <span class="contact-data-lm-10">{{ globals.kontakt_data.email }}</span>
+      </p>
+      <p>
+        <a [href]="globals.kontakt_data.instagram" target="_blank">
+          <i class="bi bi-instagram"></i>
+          <span class="contact-data-lm-10">Instagram</span>
+        </a>
+      </p>
+      <p>
+        <a [href]="globals.kontakt_data.fb" target="_blank">
+          <i class="bi bi-facebook"></i>
+          <span class="contact-data-lm-10">Facebook</span>
+        </a>
+      </p>
+    </div>
+  </div>
+</address>

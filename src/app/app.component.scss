@@ -1,0 +1,19 @@
+:host ::ng-deep .ant-back-top {
+  bottom: 100px;
+}
+
+:host ::ng-deep .ant-back-top-inner {
+  text-align: center;
+  font-size: 32px;
+  color: #1088e9;
+}
+
+:host ::ng-deep strong {
+  /*color: #1088e9;*/
+}
+
+footer {
+  height: 300px;
+  width: 100%;
+  background-color: gainsboro;
+}

@@ -1,0 +1,29 @@
+<address class="footer-contact-body">
+  <div>
+    <img src="../assets/Logo-white-let.svg" alt="Logo">
+    <div *ngFor="let adresa of globals.kontakt_data.adrese" class="adresa">
+        <i class="bi bi-geo-alt-fill icon-green"></i><strong>{{ adresa.naziv }}</strong>
+        <p>{{ adresa.adresa }}</p>
+        <p>{{ adresa.mesto }}</p>
+      </div>
+  </div>
+  
+  <div>
+    <div>
+      <p *ngFor="let telefon of globals.kontakt_data.telefoni">
+        <i class="bi bi-telephone-fill icon-blue"></i> <span class="contact-data-lm-10">{{ telefon }}</span>
+      </p>
+      <p><i class="bi bi-envelope-fill icon-blue"></i> <span class="contact-data-lm-10">{{ globals.kontakt_data.email }}</span></p>
+      <p class="footer-contact-social flex">
+        <a [href]="globals.kontakt_data.instagram" title="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+
+        <a [href]="globals.kontakt_data.fb" title="Facebook">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </p>
+
+    </div>
+  </div>
+</address>

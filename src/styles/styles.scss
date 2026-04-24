@@ -1,0 +1,124 @@
+/*@import "~ng-zorro-antd/carousel/style/index.min.css";*/ /* Import one component's styles */
+/*@import "~ng-zorro-antd/image/style/index.min.css";*/ /* Import one component's styles */
+/*@import "~ng-zorro-antd/back-top/style/index.min.css";*/ /* Import one component's styles */
+/*@import "~ng-zorro-antd/menu/style/index.min.css";*/ /* Import one component's styles */
+
+@import './abstracts/variables';
+
+@font-face {
+  font-display: swap;
+}
+
+main {
+  min-height: 800px;
+  display: block;
+}
+
+.w-full {
+  width: 100% !important;
+}
+
+.h-full {
+  height: 100% !important;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.shadow {
+  box-shadow: 0 4px 10px rgba(0,0,0,.03),0 0 2px rgba(0,0,0,.06),0 2px 6px rgba(0,0,0,.12) !important;
+}
+
+.content {
+  position: relative;
+  top: 100px;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Centered text */
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block ruby;
+}
+
+.img-text-container {
+  background: white;
+  width: 100%;
+  height: 200px;
+  position: absolute;
+  top: 60px;
+  opacity: 0.7;
+}
+
+a,
+a:visited {
+  color: $primary-color;
+  text-decoration: none;
+
+  &:hover {
+    color: $hover-link-color;
+  }
+}
+
+.icon-green {
+  color: $primary-green-color;
+}
+
+.icon-blue {
+  color: $primary-color;
+}
+
+.pull-left {
+  float: left;
+}
+
+.pull-right {
+  float: right;
+}
+
+.backToTopSmallScreen {
+  display: none;
+}
+
+.details-btn > .p-button {
+  background-color: #2a3493;
+}
+
+menu {
+    padding-left: 0;
+}
+
+@media screen and (max-width: 975px) {
+
+  .content {
+    top: 80px;
+  }
+
+  .backToTopSmallScreen {
+    display: inherit;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .content {
+    top: 80px;
+  }
+
+  .backToTopSmallScreen {
+    display: inherit;
+  }
+}
+
+@media screen and (max-width: 575px) {
+
+  .content {
+    top: 80px;
+  }
+}

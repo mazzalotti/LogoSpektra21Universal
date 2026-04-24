@@ -1,0 +1,16 @@
+
+<app-cover-parallax-head title="Galerija" imgUrl="../../assets/galerija_cover.jpg" [fixed]="true"></app-cover-parallax-head>
+
+<div class="container" *ngIf="items$ | async as items">
+
+  <div class="gallery-container">
+    <nz-image-group>
+      <div class="gallery" *ngFor="let item of items" data-aos="zoom-in">
+        <!--<img nz-image nzSrc="{{ item.urls.regular }}" src="{{ item.urls.small }}" alt="" />-->
+        <img nz-image nzSrc="{{ item.photo | zalepiRootUrl }}" alt="" />
+
+      </div>
+    </nz-image-group>
+
+  </div>
+</div>

@@ -1,0 +1,19 @@
+
+<div class="main-div">
+  <div class="second-div grid px-lg-15 px-md-13">
+    <article [class]="_classStyle + ' p-3'" *ngFor="let item of _productList" data-aos="fade-up" data-aos-once="false">
+      <div class="shadow border-round h-full post-card" [ngClass]="{'h-reverse' : _reverse}">
+        <a [routerLink]="[item.slug]">
+          <img [src]="item.photo | zalepiRootUrl" class="block w-full border-round-top" alt="BlogImage" *ngIf="item.photo" />
+        </a>
+        <div class="title-containter p-4">
+          <div class="post-naslov my-3">
+            <a [routerLink]="[item.slug]" [ngClass]="{'uppercase' : _uppercase}">{{item.title}}</a>
+          </div>
+
+        </div>
+
+      </div>
+    </article>
+  </div>
+</div>

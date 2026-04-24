@@ -1,0 +1,15 @@
+
+<div class="team-member-wrapper">
+  <div class="member-details" data-aos="fade-up" data-aos-once="true"
+       *ngIf="data$ | async as data" [style.display]="show_member_image ? 'block' : 'none'">
+
+    <app-team-member-solo-card [data]="data" (onCardLoaded)="show_member_image=true"></app-team-member-solo-card>
+    <div class="text-content" data-aos="fade-up" data-aos-once="true">
+
+      <article class="dynamicContentWrapper" [innerHTML]="data?.body | safeHtml">
+
+      </article>
+
+    </div>
+  </div>
+</div>

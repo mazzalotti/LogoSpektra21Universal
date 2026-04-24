@@ -1,0 +1,7 @@
+
+<app-cover-parallax-head title="Govorno jezički i razvojni poremećaji"
+                         imgUrl="../../../assets/default_cover.jpg"
+                         [longTitle]="true" [fixed]="true" [higher]="true"></app-cover-parallax-head>
+
+<app-card-item-list *ngIf="productList$ | async as productList" [productList]="productList"
+                    classStyle="col-lg-3 col-md-4 col-sm-6 col-xs-12"></app-card-item-list>

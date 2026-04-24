@@ -1,0 +1,23 @@
+<div class="">
+  
+  <!--ovde će se ponavljati objekat-->
+  <article class="" *ngFor="let post of _postList">
+    <div class="post-item">
+      <div class="post-item-image">
+        <a [routerLink]="['/blog', post.slug]" [title]="post.title">
+          <img [src]="post.photo | zalepiRootUrl" [title]="post.title" [alt]="post.title" width="100" height="70">
+        </a>
+      </div>
+      <div class="item-details">
+        <h3 class="blog-post-naslov">
+          <a [routerLink]="['/blog', post.slug]" [title]="post.title">{{ post.title }}</a>
+        </h3>
+        <div class="blog-post-info">
+          <span class="blog-post-date">
+            <time class="post-date">{{ post.publish_date | date:'dd.MM.YYYY.' }}</time>
+          </span>
+        </div>
+      </div>
+    </div>
+  </article>
+</div>

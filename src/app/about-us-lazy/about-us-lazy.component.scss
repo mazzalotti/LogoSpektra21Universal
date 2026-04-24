@@ -1,0 +1,88 @@
+.about-us {
+  margin-top: 20px;
+
+  & > h1, & > h2, & > h3, & > h4, & > h5 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  & p {
+    font-family: Raleway,sans-serif;
+    font-size: 14px;
+    line-height: 26px;
+    color: #737c8b;
+    font-weight: 500;
+    text-align: justify;
+  }
+
+  & > div {
+    width: 100% !important;
+  }
+}
+
+.basic-for-parts {
+  padding-left: 120px;
+  padding-right: 120px;
+  padding: 50px 120px;
+  text-align: center;
+
+  & > .text, & > .ilustration {
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+
+  & > .ilustration > img {
+    height: 150px;
+    width: auto;
+  }
+}
+
+.idea-part {
+  margin-top: 30px;
+  min-height: 250px;
+  background-color: white;
+}
+
+.team-part {
+  min-height: 350px;
+  background-color: #f7f7f7;
+}
+
+.goal-part {
+  min-height: 350px;
+  background-color: white;
+}
+
+.aos-init {
+  width: 100%;
+}
+
+
+@media screen and (max-width: 767px) {
+  .basic-for-parts {
+
+    & > .text, & > .ilustration {
+      padding-bottom: 50px;
+    }
+
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .idea-part, .team-part, .goal-part {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .team-part .text {
+    order: 2;
+  }
+
+  .team-part .ilustration {
+    order: 1;
+  }
+
+  .about-us .text, .about-us .ilustration {
+    margin-top: 15px;
+  }
+}

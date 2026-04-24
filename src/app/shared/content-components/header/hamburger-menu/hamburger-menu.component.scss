@@ -1,0 +1,79 @@
+.hamburger-menu {
+  display: none;
+  transition: 0.3s;
+  max-width: 430px;
+
+  & > button.p-button, & > i.pi.pi-bars {
+    position: absolute;
+    left: 15px;
+    left: 23px;
+    transition: 0.3s;
+    font-size: 1.4rem !important;
+    cursor: pointer;
+
+    &:hover {
+      color: #2196f3;
+    }
+
+    & > ::ng-deep span.p-button-icon {
+      font-size: 1.4rem !important;
+    }
+  }
+
+  & > #menu {
+    position: absolute;
+    left: 15px;
+    top: 45px;
+    top: 35px;
+    border-radius: 0 0 16px 16px;
+    width: calc(100% - 25px);
+  }
+
+  & .make-inline {
+    display: ruby-text;
+
+    & i {
+      font-size: 1.4rem;
+    }
+  }
+}
+
+.no-focus:focus {
+  border-color: transparent;
+  box-shadow: 0 0 0 0.2rem transparent;
+}
+
+.close-btn {
+  display: flex;
+  flex-direction: row-reverse;
+  background-color: gainsboro;
+
+  & button {
+    color: black;
+  }
+}
+
+
+
+@media screen and (max-width: 1035px) {
+
+  .hamburger-menu {
+    display: inherit;
+  }
+}
+
+@media screen and (max-width: 975px) {
+  
+}
+
+@media screen and (max-width: 767px) {
+  
+}
+
+@media screen and (max-width: 575px) {
+
+  .hamburger-menu {
+    top: 23px;
+    transition: 0.4s;
+  }
+}

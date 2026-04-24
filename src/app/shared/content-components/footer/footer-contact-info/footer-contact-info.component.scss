@@ -1,0 +1,38 @@
+
+.footer-contact-body {
+  color: #ffffff;
+  line-height: 1;
+  margin-bottom: 7px;
+
+  & img {
+    max-width: 80%;
+    margin-bottom: 12px;
+  }
+
+  & p > i {
+    margin-right: 10px;
+  }
+}
+
+.footer-contact-social a {
+  margin: 5px;
+  font-size: 20px;
+}
+
+.adresa {
+  i {
+    margin-right: 10px;
+  }
+
+  strong {
+    margin-bottom: 0.5rem;
+    display: inline-block;
+  }
+
+  p {
+    margin-left: 26px;
+    margin-bottom: 0.3rem;
+  }
+
+  margin-bottom: 1rem;
+}

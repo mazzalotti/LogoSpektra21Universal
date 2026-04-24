@@ -1,0 +1,42 @@
+
+<div class="footer-component" data-aos="fade-up">
+  <div class="footer-tb-padding footer-row">
+
+    <!--OVAJ DIV JE BITAN ZA POZADINU-->
+    <div class="footer-pozadina footer-pozadina-style">
+      <div class="footer-pozadina-style-before">
+
+      </div>
+    </div>
+
+    <div class="cela-sirina">
+      <div class="odeljak-separator margina-50">
+        <span class="linija_odejka_separatora"></span>
+      </div>
+
+      <div class="row">
+        <!--kontakt podaci-->
+        <div class="col-12 col-xl-4 col-md-6 col-sm-12 col-xs-12 footer-kontakt-main" data-aos="fade-up">
+          <app-footer-item-wrapper title="KONTAKT" titleClass="green-line">
+            <app-footer-contact-info></app-footer-contact-info>
+          </app-footer-item-wrapper>
+        </div>
+
+        <!--blog poslednje objave-->
+        <div class="col-12 col-xl-4 col-md-6 col-sm-6 col-xs-6 footer-blog-main" data-aos="fade-up" *ngIf="postListForFooter.length">
+          <app-footer-item-wrapper title="POSLEDNJE OBJAVE" titleClass="yellow-line">
+            <app-footer-recent-posts [postList]="postListForFooter"></app-footer-recent-posts>
+          </app-footer-item-wrapper>
+        </div>
+
+        <!--prijatelji sajta-->
+        <div class="col-12 col-xl-4 col-md-6 col-sm-6 col-xs-6 footer-frends-main" data-aos="fade-up" *ngIf="postListForFooter.length">
+          <app-footer-item-wrapper title="PARTNERI SAJTA" titleClass="blue-line">
+            <app-list-of-friends [friendsList]="friendsListForFooter"></app-list-of-friends>
+          </app-footer-item-wrapper>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

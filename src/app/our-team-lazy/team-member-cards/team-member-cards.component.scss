@@ -1,0 +1,144 @@
+/*@import '../../../styles/layout/card-list';*/
+@import '../../../styles/layout/rounded_card';
+
+li {
+  margin-top: 10px;
+  margin-left: 160px;
+  margin-right: 160px;
+  margin-bottom: 15px;
+}
+
+ul {
+  background-color: #f4f4f4;
+  padding-top: 5px;
+  list-style-type: none;
+}
+
+.post-card {
+  background-color: #f8f9fa;
+
+  & > span {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    padding-top: 1%;
+  }
+}
+
+.team-member-opis {
+  line-height: 1.5 !important;
+  font-size: 0.8rem !important;
+  line-height: 26px;
+  color: #737c8b;
+  font-weight: 500;
+
+  & > ul {
+    background-color: initial;
+    padding-left: 0px;
+    margin-bottom: 0.2rem;
+
+    & > li {
+      margin: initial;
+    }
+  }
+}
+
+.team-member-name {
+  font-size: 1.25rem !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+
+  & h2 {
+    color: #2a3493;
+    font-size: calc(0.9vw + 1rem);
+  }
+
+  & h5 {
+    font-size: 1rem !important;
+    color: #737c8b;
+    font-weight: 600;
+  }
+}
+
+.main-div .second-div {
+  background-color: #f8f9fa;
+  background-color: transparent;
+  width: 100%;
+  height: auto;
+  padding-left: 320px;
+  padding-right: 320px;
+  padding-bottom: 25px;
+  padding-top: 0;
+}
+
+/*profilna slika*/
+.round-img {
+  border-radius: 50%;
+  width: 60% !important;
+  height: auto;
+  max-width: 225px;
+  border: 8px solid #8ad7f6;
+  margin-top: 10%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.member-footer-btn {
+  width: 100%;
+  height: 80px;
+}
+
+.details-btn {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translate(-50%);
+
+  & .p-button {
+    background-color: #2a3493 !important;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .main-div .second-div {
+    padding-left: 130px;
+    padding-right: 130px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .main-div .second-div {
+    padding-left: 70px;
+    padding-right: 70px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .main-div .second-div {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .team-member-name > h5 {
+    font-size: calc(0.9vw + 0.7rem) !important;
+  }
+
+  .team-member-opis {
+    line-height: 1.5 !important;
+    font-size: 14px;
+    line-height: 26px;
+    color: #737c8b;
+    font-weight: 500;
+  }
+
+  .col-xs-12 {
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+  }
+}

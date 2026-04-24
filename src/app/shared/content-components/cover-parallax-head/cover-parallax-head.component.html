@@ -1,0 +1,11 @@
+
+<div class="cover-container">
+  <div [class]="_fixed ? 'page-parallax-fixed' : 'page-parallax'"
+       [style.background-image]="'url(' + _imgUrl +' )'"
+       [ngClass]="{'page-parallex-higher' : _higher}">
+    <div class="page-cover-caption" *ngIf="_showTitle">
+      <h1 class="border" [ngClass]="{'long-title' : _longTitle}">{{_title}}</h1>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,97 @@
+@import '../../../../styles/abstracts/variables';
+
+.page-parallax {
+  /* The image used */
+  background-image: url("../../../../assets/default_cover.jpg");
+  /* Set a specific height */
+  min-height: 250px;
+  max-height: 300px;
+  width: 100%;
+  /* Create the parallax scrolling effect */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.page-parallax-fixed {
+  /* The image used */
+  background-image: url("../../../../assets/default_cover.jpg");
+  /* Set a specific height */
+  min-height: 250px;
+  max-height: 300px;
+  width: 100%;
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.page-parallex-higher {
+  min-height: 350px;
+  max-height: 450px;
+}
+
+.page-cover-caption {
+  position: absolute;
+  left: 0;
+  top: 150px;
+  width: 100%;
+  height: auto;
+  text-align: center;
+  color: #111;
+  opacity: 0.8;
+  background-color: white;
+
+  & span.border {
+    /*color: #3e3e3e;*/
+    color: $primary-tile-color;
+    padding: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    font-size: 72px;
+    border: none !important;
+  }
+
+  & h1.border {
+    /*color: #3e3e3e;*/
+    color: $primary-tile-color;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    font-size: 72px;
+    border: none !important;
+    margin-bottom: .5em;
+    line-height: var(--bs-body-line-height);
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .page-cover-caption h1.long-title {
+    /*font-size: calc(3vw + 1rem);*/
+  }
+}
+
+@media screen and (max-width: 1140px) {
+  .page-cover-caption h1.long-title {
+    font-size: calc(3vw + 1rem);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .page-cover-caption h1.long-title {
+    font-size: calc(3vw + 1rem);
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .page-cover-caption h1.border {
+    font-size: 36px;
+  }
+  .page-cover-caption h1.long-title {
+    font-size: 6vw;
+    font-size: calc(3vw + 1rem);
+  }
+
+  .page-parallax-fixed {
+    /*background-size: contain;*/
+    background-attachment: initial;
+  }
+}

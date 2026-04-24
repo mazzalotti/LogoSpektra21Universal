@@ -1,0 +1,38 @@
+@import '../../../styles/layout/dynamic-content-wrapper';
+
+.text-content {
+  max-width: 850px;
+  display: block;
+  margin: auto;
+  margin-bottom: 100px;
+}
+
+.member-details {
+  width: 100%;
+  display: block;
+}
+
+.team-member-wrapper {
+  min-height: 600px;
+}
+
+@media screen and (max-width: 900px) {
+  .text-content {
+    padding: 25px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .text-content {
+    padding: 25px;
+
+    & > .dynamicContentWrapper > p > img {
+      width: 50% !important;
+      height: auto !important;
+    }
+  }
+}
+
+@media screen and (max-width: 575px) {
+  
+}

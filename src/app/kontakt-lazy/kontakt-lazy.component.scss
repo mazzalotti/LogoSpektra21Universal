@@ -1,0 +1,58 @@
+@import '../../styles/abstracts/variables';
+
+.kontakt-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.kontakt-parallax {
+  /* The image used */
+  background-image: url("../../assets/kontakt-baner.jpg");
+  /* Set a specific height */
+  min-height: 250px;
+  max-height: 300px;
+  width: 100%;
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.kontakt-caption {
+  position: absolute;
+  left: 0;
+  top: 150px;
+  width: 100%;
+  text-align: center;
+  color: #111;
+  opacity: 0.8;
+  background-color: white;
+
+  & span.border {
+    /*color: #3e3e3e;*/
+    color: $primary-tile-color;
+    padding: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    font-size: 72px;
+    border: none !important;
+  }
+
+  & h1.border {
+    /*color: #3e3e3e;*/
+    color: $primary-tile-color;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    font-size: 72px;
+    border: none !important;
+    margin-bottom: .5em;
+    line-height: var(--bs-body-line-height);
+  }
+}
+
+@media screen and (max-width: 575px) {
+
+  .kontakt-parallax {
+    background-attachment: initial;
+  }
+}

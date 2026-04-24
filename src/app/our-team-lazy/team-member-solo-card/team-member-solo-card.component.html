@@ -1,0 +1,28 @@
+
+<div class="row member-content">
+  <div class="col-lg-3 col-md-4 col-sm-12 col-xs-4 p-3 member-photo"
+       *ngIf="_data?.photo" [style.display]="show_member_image ? 'initial' : 'none'">
+    <span>
+      <img [src]="_data?.photo | zalepiRootUrl"
+           (load)="switchToShowImage()"
+           class="block w-full border-round-top round-img"
+           [alt]="'Slika člana tima ' + _data?.name" />
+    </span>
+    <p-button [routerLink]="[_data?.slug]"
+              *ngIf="_showActionButton"
+              type="button" class="details-btn mb-4"
+              styleClass="">{{_buttonActionLabel}}</p-button>
+  </div>
+  <div class="col-lg-9 col-md-8 col-sm-12 col-xs-12  member-info">
+    <h1 class="member-name">{{_data?.name}}</h1>
+    <h4 class="job-title">{{_data?.job_title}}</h4>
+    <ul>
+      <li *ngFor="let skill of _data?.skill_tags">{{ skill.name }}</li>
+    </ul>
+
+  </div>
+
+  <div class="member-footer-btn">
+
+  </div>
+</div>

@@ -1,0 +1,36 @@
+
+<div class="main-div">
+  <div class="second-div grid px-lg-15 px-md-13">
+    <article class="col-lg-4 col-md-6 col-sm-6 col-xs-12 p-3" *ngFor="let post of postList$ | async" data-aos="fade-up" data-aos-once="false">
+      <div class="shadow border-round h-full post-card">
+        <a [routerLink]="[post.slug]">
+          <img [src]="post.photo | zalepiRootUrl" class="block w-full border-round-top" alt="BlogImage" *ngIf="post.photo" />
+        </a>
+        <div class="p-4">
+
+          <div class="post-naslov mb-3">
+            <a [routerLink]="[post.slug]">
+              <h2>
+                {{post.title}}
+              </h2>
+            </a>
+          </div>
+          <div class="post-opis mb-3">
+            <a [routerLink]="[post.slug]">
+
+              <div [innerHTML]="post.description | safeHtml" class="blog-description">
+              </div>
+
+            </a>
+          </div>
+        </div>
+        <div class="blog-post-info">
+          <span class="blog-post-date">
+            <time class="post-date"><i class="bi bi-calendar3"></i> {{ post.publish_date | date:'dd.MM.YYYY.' }}</time>
+          </span>
+        </div>
+
+      </div>
+    </article>
+  </div>
+</div>
