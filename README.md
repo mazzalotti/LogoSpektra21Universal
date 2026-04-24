@@ -1,0 +1,1 @@
+# LogoSpektra21Universal
